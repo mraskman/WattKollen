@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sonos-playbar", "namn": "Sonos Playbar", "rum": "Vardagsrum", "kategori": "Ljud", "inkopplad": true, "standard_lage": "vila",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "tillverkare"},
+      "vila": {"watt": 6.1, "kalla": "tillverkare"},
+      "pa": {"watt": 25.0, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 4.0, "vila_timmar": 20.0, "av_timmar": 0.0},
+    "schema_helg": {"pa_timmar": 6.0, "vila_timmar": 18.0, "av_timmar": 0.0}
+  },
+  {
+    "id": "sonos-play3-vanster", "namn": "Sonos Play:3 vänster", "rum": "Vardagsrum", "kategori": "Ljud", "inkopplad": true, "standard_lage": "vila",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "tillverkare"},
+      "vila": {"watt": 4.4, "kalla": "tillverkare"},
+      "pa": {"watt": 18.0, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 3.0, "vila_timmar": 21.0, "av_timmar": 0.0},
+    "schema_helg": {"pa_timmar": 5.0, "vila_timmar": 19.0, "av_timmar": 0.0}
+  },
+  {
+    "id": "sonos-play3-hoger", "namn": "Sonos Play:3 höger", "rum": "Vardagsrum", "kategori": "Ljud", "inkopplad": true, "standard_lage": "vila",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "tillverkare"},
+      "vila": {"watt": 4.4, "kalla": "tillverkare"},
+      "pa": {"watt": 18.0, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 3.0, "vila_timmar": 21.0, "av_timmar": 0.0},
+    "schema_helg": {"pa_timmar": 5.0, "vila_timmar": 19.0, "av_timmar": 0.0}
+  },
+  {
+    "id": "sonos-sub", "namn": "Sonos Sub (Gen 2/3)", "rum": "Vardagsrum", "kategori": "Ljud", "inkopplad": true, "standard_lage": "vila",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "tillverkare"},
+      "vila": {"watt": 3.8, "kalla": "tillverkare"},
+      "pa": {"watt": 25.0, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 3.0, "vila_timmar": 21.0, "av_timmar": 0.0},
+    "schema_helg": {"pa_timmar": 5.0, "vila_timmar": 19.0, "av_timmar": 0.0}
+  },
+  {
+    "id": "lg-nanocell-tv", "namn": "LG NanoCell TV", "rum": "Vardagsrum", "kategori": "TV", "inkopplad": true, "standard_lage": "av",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "uppskattning"},
+      "vila": {"watt": 0.5, "kalla": "uppskattning"},
+      "pa": {"watt": 80.0, "min_watt": 60.0, "max_watt": 120.0, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 4.0, "vila_timmar": 4.0, "av_timmar": 16.0},
+    "schema_helg": {"pa_timmar": 6.0, "vila_timmar": 4.0, "av_timmar": 14.0}
+  },
+  {
+    "id": "yamaha-forstarkare", "namn": "Yamaha Förstärkare", "rum": "Vardagsrum", "kategori": "Ljud", "inkopplad": true, "standard_lage": "av",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "uppskattning"},
+      "vila": {"watt": 2.0, "kalla": "uppskattning"},
+      "pa": {"watt": 120.0, "min_watt": 40.0, "max_watt": 220.0, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 3.0, "vila_timmar": 2.0, "av_timmar": 19.0},
+    "schema_helg": {"pa_timmar": 5.0, "vila_timmar": 2.0, "av_timmar": 17.0}
+  },
+  {
+    "id": "philips-dvp9000s", "namn": "Philips DVP9000S DVD", "rum": "Vardagsrum", "kategori": "Video", "inkopplad": true, "standard_lage": "av",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "uppskattning"},
+      "vila": {"watt": 1.0, "kalla": "uppskattning"},
+      "pa": {"watt": 25.0, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 1.0, "vila_timmar": 1.0, "av_timmar": 22.0},
+    "schema_helg": {"pa_timmar": 2.0, "vila_timmar": 1.0, "av_timmar": 21.0}
+  },
+  {
+    "id": "router", "namn": "Router", "rum": "Vardagsrum", "kategori": "Nätverk", "inkopplad": true, "standard_lage": "pa",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "uppskattning"},
+      "vila": {"watt": 12.0, "kalla": "uppskattning"},
+      "pa": {"watt": 12.0, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 24.0, "vila_timmar": 0.0, "av_timmar": 0.0},
+    "schema_helg": {"pa_timmar": 24.0, "vila_timmar": 0.0, "av_timmar": 0.0}
+  },
+  {
+    "id": "skivspelare-1", "namn": "Skivspelare 1", "rum": "Vardagsrum", "kategori": "Musik", "inkopplad": true, "standard_lage": "av",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "uppskattning"},
+      "vila": {"watt": 0.0, "kalla": "uppskattning"},
+      "pa": {"watt": 5.0, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 1.0, "vila_timmar": 0.0, "av_timmar": 23.0},
+    "schema_helg": {"pa_timmar": 2.0, "vila_timmar": 0.0, "av_timmar": 22.0}
+  },
+  {
+    "id": "skivspelare-2", "namn": "Skivspelare 2", "rum": "Vardagsrum", "kategori": "Musik", "inkopplad": true, "standard_lage": "av",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "uppskattning"},
+      "vila": {"watt": 0.0, "kalla": "uppskattning"},
+      "pa": {"watt": 5.0, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 1.0, "vila_timmar": 0.0, "av_timmar": 23.0},
+    "schema_helg": {"pa_timmar": 2.0, "vila_timmar": 0.0, "av_timmar": 22.0}
+  },
+  {
+    "id": "kassettbandspelare", "namn": "Kassettbandspelare", "rum": "Vardagsrum", "kategori": "Musik", "inkopplad": true, "standard_lage": "av",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "uppskattning"},
+      "vila": {"watt": 0.0, "kalla": "uppskattning"},
+      "pa": {"watt": 12.0, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 1.0, "vila_timmar": 0.0, "av_timmar": 23.0},
+    "schema_helg": {"pa_timmar": 2.0, "vila_timmar": 0.0, "av_timmar": 22.0}
+  },
+  {
+    "id": "julstjarna", "namn": "Julstjärna", "rum": "Vardagsrum", "kategori": "Sasong", "inkopplad": false, "standard_lage": "av",
+    "lagen": {
+      "av": {"watt": 0.0, "kalla": "uppskattning"},
+      "vila": {"watt": 0.0, "kalla": "uppskattning"},
+      "pa": {"watt": 4.5, "kalla": "uppskattning"}
+    },
+    "schema_vardag": {"pa_timmar": 0.0, "vila_timmar": 0.0, "av_timmar": 24.0},
+    "schema_helg": {"pa_timmar": 0.0, "vila_timmar": 0.0, "av_timmar": 24.0}
+  }
+]

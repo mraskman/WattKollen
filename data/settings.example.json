@@ -1,0 +1,26 @@
+{
+  "el_omrade": "SE4",
+  "avtalstyp": "kvartspris",
+  "moms_faktor": 1.25,
+  "ar": 2027,
+  "elhandel": {
+    "leverantor": "Greenely",
+    "fast_avgift_per_manad_exkl": 55.20,
+    "rorliga_kostnader_ore_exkl": {
+      "elcertifikat": 0.00,
+      "ursprungsgarantier": 0.16,
+      "omkostnader_elinkop": 13.26,
+      "balansansvar_se4": 7.29
+    }
+  },
+  "elnat": {
+    "leverantor": "Oresundskraft Elnat",
+    "tariff": "Lägenhet Enkeltariff",
+    "abonnemang_per_ar_exkl": 1668.00,
+    "overforing_fast_ore_per_kwh_exkl": 12.40,
+    "overforing_spot_procent": 0.075
+  },
+  "skatt": {
+    "energiskatt_ore_per_kwh_exkl": 36.20
+  }
+}
